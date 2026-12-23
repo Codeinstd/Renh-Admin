@@ -1,0 +1,9 @@
+{
+  "name": "renh-admin",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "start": "npx --yes serve@14 -l 5501 .",
+    "check": "node --check js/config.js && node --check js/api.js && node --check js/app.js"
+  }
+}
